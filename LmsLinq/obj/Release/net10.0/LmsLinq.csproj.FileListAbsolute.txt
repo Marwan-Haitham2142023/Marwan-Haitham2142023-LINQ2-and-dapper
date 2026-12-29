@@ -1,0 +1,16 @@
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\bin\Release\net10.0\LmsLinq.exe
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\bin\Release\net10.0\LmsLinq.deps.json
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\bin\Release\net10.0\LmsLinq.runtimeconfig.json
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\bin\Release\net10.0\LmsLinq.dll
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\bin\Release\net10.0\LmsLinq.pdb
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\obj\Release\net10.0\LmsLinq.GeneratedMSBuildEditorConfig.editorconfig
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\obj\Release\net10.0\LmsLinq.AssemblyInfoInputs.cache
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\obj\Release\net10.0\LmsLinq.AssemblyInfo.cs
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\obj\Release\net10.0\LmsLinq.csproj.CoreCompileInputs.cache
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\obj\Release\net10.0\LmsLinq.sourcelink.json
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\obj\Release\net10.0\LmsLinq.dll
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\obj\Release\net10.0\refint\LmsLinq.dll
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\obj\Release\net10.0\LmsLinq.pdb
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\obj\Release\net10.0\LmsLinq.genruntimeconfig.cache
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\obj\Release\net10.0\ref\LmsLinq.dll
+D:\Simulation Resources\Marwan-Haitham2142023-LINQ2-and-dapper\LmsLinq\obj\Release\net10.0\LmsLinq.csproj.Up2Date
